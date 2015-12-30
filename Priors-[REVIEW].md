@@ -1,1 +1,2 @@
-Proposed Gods of this Universe
+## Race Characteristics
+Priors are a race of eternal, immortal beings. Each individual prior has an inherent responsibility for a specific domain in the universe, having a nigh-omniscience and nigh-omnipotence in their respective domains.
