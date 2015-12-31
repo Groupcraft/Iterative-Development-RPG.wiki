@@ -4,7 +4,7 @@ Priors are a race of eternal, immortal beings. Each individual Prior has an inhe
 ## Physical Attributes
 ![](https://github.com/Groupcraft/Iterative-Development-RPG/blob/Characters/Priors/img/faces/Priors.png?raw=true)
 
-Priors have pale, grey-toned skin and equip themselves with opulent clothing, armory, and weaponry. They tend to be very mild-mannered with an understanding that all occurrences are ephemeral and therefore insignificant.
+Priors have pale, grey-toned skin and equip themselves with opulent clothing, armory, and weaponry. They tend to be very mild-mannered, to the point of being entirely indifferent, with an understanding that all occurrences are ephemeral and therefore insignificant.
 
 ## Named Priors and their Domains
 * Pelor, Balance
