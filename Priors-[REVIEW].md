@@ -4,7 +4,7 @@ Priors are a race of eternal, immortal beings. Each individual Prior has an inhe
 ## Physical Attributes
 ![](https://github.com/Groupcraft/Iterative-Development-RPG/blob/Characters/Priors/img/faces/Priors.png?raw=true)
 
-Priors have pale, grey-toned skin and equip themselves with opulent clothing, armory, and weaponry. They tend to be very mild-mannered, to the point of being entirely indifferent, with an understanding that all occurrences are ephemeral and therefore insignificant.
+Priors have pale, grey-toned skin and equip themselves with opulent clothing, armory, and weaponry. They tend to be very mild-mannered, to the point of being entirely indifferent, with an understanding that all occurrences will be lost to time and are therefore insignificant.
 
 ## Named Priors and their Domains
 * Pelor, Balance
@@ -22,3 +22,9 @@ The eternal nature of Priors causes them to disregard the importance or signific
 Priors are completely disconnected from any creations with finite time; entire civilizations, worlds, and other ephemeral creations have come and gone both from existence and from the memory of all Priors with the exception of Anborose. Dwelling on such knowledge is considered impractical.
 
 Eternity dulls several lingering questions concerning the state of the Prior universe, in particular how Hialy came into existence as the assumed first Prior. Enu claims that there is another beyond Priors, but the notion is disregarded as impractical since there has been no such persistent revelation.
+
+## Creation & Obviation
+With the exception of the Priors themselves, all things that exist and no longer exist are due to the workings of Fale and Trindol.
+
+## Ascension & Descension
+Although extremely uncommon, the Priors may choose to ascend a sentient creation to become a Prior. Ascension is a normalization and nullification process where the new Prior becomes accustomed to their domain and becomes indifferent to all things related to time.
