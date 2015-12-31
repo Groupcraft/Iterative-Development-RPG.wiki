@@ -4,7 +4,7 @@ Priors are a race of eternal, immortal beings. Each individual Prior has an inhe
 ## Physical Attributes
 ![](https://github.com/Groupcraft/Iterative-Development-RPG/blob/Characters/Priors/img/faces/Priors.png?raw=true)
 
-Priors have pale, grey-toned skin and equip themselves with opulent clothing, armory, and weaponry. They tend to be very mild-mannered, to the point of being entirely indifferent, with an understanding that all occurrences will be lost to time and are therefore insignificant.
+Priors have pale, grey-toned skin and equip themselves in opulent clothing, armory, and weaponry. They tend to be very mild-mannered, to the point of being entirely indifferent, with an understanding that all occurrences will be lost to time and are therefore insignificant in the longterm.
 
 ## Named Priors and their Domains
 * Pelor, Balance
@@ -27,4 +27,4 @@ Eternity dulls several lingering questions concerning the state of the Prior uni
 With the exception of the Priors themselves, all things that exist and no longer exist are due to the workings of Fale and Trindol.
 
 ## Ascension & Descension
-Although extremely uncommon, the Priors may choose to ascend a sentient creation to become a Prior. Ascension is a normalization and nullification process where the new Prior becomes accustomed to their domain and becomes indifferent to all things related to time.
+Although extremely uncommon, the Priors may choose to ascend a sentient creation to become a Prior. Ascension is a normalization and nullification process where the new Prior becomes accustomed to their domain and becomes indifferent to all things related to time. Most ascensions are overseen by Fale and Pelor, while most descensions are overseen by Trindol and Malleock.
